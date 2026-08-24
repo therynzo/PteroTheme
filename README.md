@@ -1,1 +1,1 @@
-# PteroTheme
+**TheRynzo Pterodactyl Own Theme!**
